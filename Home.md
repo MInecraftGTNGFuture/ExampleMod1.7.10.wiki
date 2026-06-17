@@ -26,7 +26,7 @@ We had our fair share in struggles with build scripts for Minecraft Forge. There
 
 ### Help! I'm stuck!
 
-We all have been there! Check out our [FAQ](docs/FAQ.md). If that doesn't help, please open an issue.
+We all have been there! Check out our [FAQ](FAQ.md). If that doesn't help, please open an issue.
 
 ### Getting started
 
@@ -40,7 +40,7 @@ Creating mod from scratch:
 7. Make sure to check out the rest sections of this file.
 8. You are good to go!
 
-We also have described guidelines for existing mod [migration](docs/migration.md) and [porting](docs/porting.md)
+We also have described guidelines for existing mod [migration](migration.md) and [porting](porting.md)
 
 ### Features
 
